@@ -1,0 +1,21 @@
+.container{
+    display: flex;
+    background-color: rgb(186, 201, 204);
+    width: 800px;
+    height: 450px;
+    justify-content: space-around;
+    align-items: center;
+    border-radius: 20px;
+}
+.content{
+    width: 450px;
+}
+.texto{
+    padding: 20px 0;
+}
+.button{
+    background-color: black;
+    color: white;
+    border-radius: 7px;
+    padding: 10px 5px;
+}
